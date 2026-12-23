@@ -1,0 +1,7 @@
+(setq custom-file (expand-file-name "custom.el" user-emacs-directory))
+(load custom-file 'noerror)
+
+(tool-bar-mode 0)
+(menu-bar-mode 0)
+(setq display-line-numbers-type 'relative)
+(global-display-line-numbers-mode 1)
