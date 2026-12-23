@@ -1,0 +1,8 @@
+# Emacs backups
+*~
+\#*\#
+
+# Generated files
+/auto-save-list/
+/eln-cache/
+/elpa/
