@@ -1,4 +1,4 @@
-38455
+41287
 50
 Emacs tutorial.  See end for copying conditions.
 
@@ -23,7 +23,29 @@ try using a command.  For instance:
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 [Middle of page left blank for didactic purposes.   Text continues below]
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -64,8 +86,7 @@ The following commands are useful for viewing screenfuls:
 		 to the center of the screen.
 		 (That's CONTROL-L, not CONTROL-1.)
 
->> Find
- the cursor, and note what text is near it.  Then type C-l.
+>> Find the cursor, and note what text is near it.  Then type C-l.
    Find the cursor again and notice that the same text is still near
    the cursor, but now it is in the center of the screen.
    If you press C-l again, this piece of text will move to the top of
@@ -237,7 +258,8 @@ This should have scrolled the text up by 8 lines.  If you would like
 to scroll it down again, you can give an argument to M-v.
 
 If you are using a graphical display, such as X or MS-Windows, there
-should be a tall rectangular area called a scroll bar on one the Emacs window.  You can scroll the text by clicking the mouse in
+should be a tall rectangular area called a scroll bar on one side of
+the Emacs window.  You can scroll the text by clicking the mouse in
 the scroll bar.
 
 If your mouse has a wheel button, you can also use this to scroll.
@@ -344,9 +366,8 @@ Deleting the Newline character between two lines merges them into
 one line.  If the resulting combined line is too long to fit in the
 screen width, it will be displayed with a continuation line.
 
-
 >> Move the cursor to the beginning of a line and type <DEL>.  This
-    merges that line with the previous line.
+   merges that line with the previous line.
 
 >> Type <Return> to reinsert the Newline you deleted.
 
@@ -427,7 +448,7 @@ lines and their Newlines; typing C-k twice would not do that.
 
 You can yank the killed text either at the same place where it was
 killed, or at some other place in the text you are editing, or even in
-a different file.  You can yank the same text several times; thatm
+a different file.  You can yank the same text several times; that
 makes multiple copies of it.  Some other editors call killing and
 yanking "cutting" and "pasting" (see the Glossary in the Emacs
 manual).
@@ -577,7 +598,7 @@ If you find a second file with C-x C-f, the first file remains
 inside Emacs.  You can switch back to it by finding it again with
 C-x C-f.  This way you can get quite a number of files inside Emacs.
 
-
+Emacs stores each file's text inside an object called a "buffer".
 Finding a file makes a new buffer inside Emacs.  To see a list of the
 buffers that currently exist, type
 
@@ -587,7 +608,7 @@ buffers that currently exist, type
 
 See how each buffer has a name, and it may also have a file name for
 the file whose contents it holds.  ANY text you see in an Emacs window
-nis always part of some buffer.
+is always part of some buffer.
 
 >> Type C-x 1 to get rid of the buffer list.
 
@@ -746,7 +767,7 @@ You already know what the filename means--it is the file you have
 found.  NN% indicates your current position in the buffer text; it
 means that NN percent of the buffer is above the top of the screen.
 If the top of the buffer is on the screen, it will say "Top" instead
-of "0%".  If the bottom of the buffer is on the screen, it will say
+of " 0%".  If the bottom of the buffer is on the screen, it will say
 "Bot".  If you are looking at a buffer so small that all of it fits on
 the screen, the mode line says "All".
 

@@ -1,0 +1,52 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/home/akar/Desktop/" . "programming_correctness/")
+ ("/home/akar/" . ".config/")
+ ("/home/" . "akar/")
+ ("/" . "home/")
+ ("/mnt/data/" . "4code/")
+ ("/mnt/" . "data/")
+ ("/home/akar/.config/" . "emacs/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/home/akar/.config/emacs/"
+ "/home/akar/Desktop/programming_correctness/"
+ "/mnt/data/4code/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ "init.el"
+ "PfS.pdf"
+ "PfS.ps"
+ "custom.el"
+ "lexer.c"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/home/akar/.config/emacs/" (27439 51058 801327 900000) "elpa/" "init.el" ".git/" "./" "custom.el~" "ido.last" "init.el~" "custom.el" ".gitignore" "tutorial/" "ido.last~" "auto-save-list/" "../" "lisp/" "eln-cache/")
+
+ ("/home/akar/" (27439 51062 377328 1000) "jdtls-debug.txt" ".zcompdump-ArchMe-5.9.2.zwc" ".emacs~" "java-lsp-test/" "Music/" "Templates/" ".m2/" ".java/" ".gradle/" "TUTORIAL" "foo~" ".eclipse/" ".var/" ".gitconfig" ".zcompdump" "./" ".packettracer" "2026-04-19 18-00-09.mp4" ".viminfo" "2026-04-19 17-56-29.mp4" ".rustup/" "pls_work.cpp" "java-lsp-test-workspace/" ".mozilla/" "2026-04-19 19-51-48.mp4" ".emacs.backup" ".bash_logout" ".pki/" "Projects/" ".p10k.zsh" ".zsh_history" "2026-04-23 20-03-22.mp4" "StudentRegistration.class" "Public/" ".cache/" "pt/" ".zcompdump-ArchMe-5.9.2" "Downloads/" ".config/" "Videos/" ".cargo/" ".local/" "TUTORIAL~" ".swt/" ".gnupg/" ".bashrc" "yay/" ".mariadb_history" "#foo#" ".python_history" "notes.txt.save" "sketchbook/" ".zshrc" "foo" ".gtkrc-2.0" ".copilot/" ".oh-my-zsh/" "StudentRegistration.java" "Pictures/" ".visualizers/" ".config-43pr-broken/" "notes.txt" ".bash_profile" ".fonts.conf" ".emacs.d.old/" ".vscode-oss/" "Desktop/" ".vscode-oss-shared/" ".shell.pre-oh-my-zsh" ".zcompdump-ArchMe-5.9.1.zwc" ".wine/" "IdeaProjects/" ".zcompdump-ArchMe-5.9" ".bash_history" "#.emacs#" ".ssh/" "photorec.se2" "Documents/" ".npm/" ".zcompdump-ArchMe-5.9.1" "nohup.out" ".venv/" ".zcompdump-ArchMe-5.9.zwc" "../" "ystemctl show mariadb -p RuntimeDirectory -p User -p Groupsystemctl show mariadb -p RuntimeDirectory -p User -p Group" ".wget-hsts")
+
+ ("/home/akar/Desktop/programming_correctness/" (27439 50917 548323 913000) "PfS.pdf" "./" "PfS.ps" "../")
+
+ ("/home/akar/.config/" (27439 39885 982012 505000) "asm-lsp/" "kdedefaults/" "chrome-flags.conf" "kded6rc" "plasma-org.kde.plasma.desktop-appletsrc" "kwinoutputconfig.json" "spicetify/" "discord/" "kscreenlockerrc" "code-flags.conf" "menus/" "discoverrc" "fontconfig/" "emacs/" "htop/" "cava/" "katemetainfos" "gtkrc-2.0" "kactivitymanagerd-statsrc" "wezterm/" "gtk-4.0/" "kate-externaltoolspluginrc" "JetBrains/" "./" "kconf_updaterc" "gtk-3.0/" "nautilus/" "kactivitymanagerdrc" "xdg-desktop-portal/" "kwriterc" "wallust/" "touchpadxlibinputrc" "kde-material-you-colors/" "krunnerrc" "kdeglobals" "user-dirs.locale" "kaccessrc" "kglobalshortcutsrc" "plasma-welcomerc" "baloofilerc" "dconf/" "qt5ct/" "konsolerc" "QtProject.conf" "konsolesshconfig" "xsettingsd/" "processing/" "spotify/" "QtProject/" "s-tui/" "kgammarc" "neofetch/" "kded5rc" "plasmaparc" "konsole.notifyrc" "autostart/" "nwg-look/" "dolphinrc" "powerdevilrc" "libaccounts-glib/" "kwinrulesrc" "katerc" "yay/" "BraveSoftware/" "mimeapps.list" "swappy/" "gtkrc" "foot/" "vesktop/" "darklyrc" "plasma-workspace/" "procps/" "qtvirtualkeyboard/" "plasma-nm" "kitty/" "plasmashellrc" "btop/" "pavucontrol-qt/" "session/" "KDE/" "kicad/" "user-dirs.dirs" "plasmanotifyrc" "libreoffice/" "thorium-flags.conf" "nvim.backup/" "obs-studio/" "systemd/" "Mousepad/" "plasmarc" "pulse/" "trashrc" "Code - OSS/" "go/" "gh/" "nvim/" "fastfetch/" "powermanagementprofilesrc" "ghostty/" "ksmserverrc" "baloofileinformationrc" "kcminputrc" "bluedevilglobalrc" "Kvantum/" "Trolltech.conf" "kwalletrc" "spectaclerc" "katevirc" "sddmthemeinstallerrc" "ktimezonedrc" "mpv/" "kwinrc" "panel-backup" "plasma-localerc" "kate/" "../" "systemmonitorrc" "viewnior/")
+
+ ("/home/akar/Desktop/" (27436 6035 201411 355000) ".pdf" "operating_systems_three_easy_pieces.pdf" ".docx" "mathematics/" "practice-makes-perfect-complete-french-grammar (1).pdf" "skills_beyond_writing_functional_code.docx" "steps_and_schedules.odt" "./" "shell.docx" "The Linux Programming Interface.pdf" "CSAPP_2016.pdf" "dbeaver_user" ".~lock.ea_fractals_presentation.pptx#" "programming_correctness/" "how_to_search.docx" "modernC.pdf" "Effective C++（Second Edition）- Scott Meyers.pdf" "funny_jokes/" "Billing_System_Programming_&_Software_Engineering_Learning_Roadmap.docx" "How_to_understand_different_parts_of_an_algorithm.docx" "table_of_work.docx" "Mastering_CPP_Pointers_Second_Edition.pdf" "how_to_lexers.docx" ".directory" "Testing_Report.pdf" "Mastering_C23.pdf" "Emacs_keybindings.docx" "../" "python_projects_roadmap.docx")
+
+ ("/mnt/data/4code/" (27439 27227 392029 905000) "1C" "new_test.c" "test_env.c" "new_test" "main" "2C_2_way_pipes.c" "lexer.c~" "test_env" "3C_signals.c" "1C.c" "lexer.c" "4C_two_forks.c" "2C_2_way_pipes" "./" "lexem_ai" "lexem_ai.c" "switchs_lexer.c" "#lexer.c#" "../" "lexer" "switchs_lexer")
+
+ ("/mnt/data/" (27437 12913 394034 450000) ".Trash-1000/" "3code/" "latex/" "practice_2_files.cpp" "code/" "B02052452_AkarSlemanJalal_HTML/" "practice_1_files.cpp" "ostep_git/" "uni/" "ACP_temp" "grades.txt" "code2/" "people.txt" "uni_cherno.cpp" "5codeCpp/" "lol/" "practice_2_files" "ACP_console_chat_server_with_account/" "practice_1_files" "lost+found/" "tmp_proj_html/" "./" "asmb/" "6codepy/" "4code/" "../" "html/")
+
+ ("/mnt/" (26955 41083 726060 133000) "data/" "./" "otherdrive/" "../")
+
+ ("/home/" (26954 19460 460159 752000) "./" "akar/" "../")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t
